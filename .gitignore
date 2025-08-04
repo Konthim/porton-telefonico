@@ -1,0 +1,14 @@
+# Logs
+*.log
+/var/log/asterisk/porton_log.txt
+
+# Configuraciones locales
+config.local
+
+# Archivos temporales
+*.tmp
+*.bak
+
+# Credenciales
+passwords.txt
+secrets.txt
